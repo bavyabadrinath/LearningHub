@@ -1,0 +1,142 @@
+{
+    "id": "te_1",
+    "info":
+    {
+        "title": "Essential Travel Spanish",
+        "thumbnailImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+        "backgroundImageUrl": "https://images.unsplash.com/photo-1557683316-973673baf926?w=800&h=400&fit=crop",
+        "subtitle": "with Sofia"
+    },
+    "units":
+    [
+        {
+            "id": "unit_0",
+            "title": "Conversaciones de Restaurante",
+            "days":
+            [
+                {
+                    "id": "day_0",
+                    "title": "¿Puede recomendar un buen restaurante?",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "Can you recommend a good restaurant?"
+                },
+                {
+                    "id": "day_1",
+                    "title": "¿Podríamos tener una mesa junto a la ventana?",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "Could we get a table by the window?"
+                },
+                {
+                    "id": "day_2",
+                    "title": "¿Podríamos ver el menú, por favor?",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "Could we see the menu, please?"
+                },
+                {
+                    "id": "day_3",
+                    "title": "Quiero la pasta sin champiñones.",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "I'll have the pasta without mushrooms."
+                },
+                {
+                    "id": "day_4",
+                    "title": "¿Podría traer servilletas adicionales?",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "Could you bring some extra napkins?"
+                },
+                {
+                    "id": "day_5",
+                    "title": "Confianza en Restaurantes",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "Dining Out Confidence - Review Day"
+                }
+            ]
+        },
+        {
+            "id": "unit_1",
+            "title": "Aeropuerto y Transporte",
+            "days":
+            [
+                {
+                    "id": "day_6",
+                    "title": "Proceso de Check-in en el Aeropuerto",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "Airport Check-in Process"
+                },
+                {
+                    "id": "day_7",
+                    "title": "Seguridad e Inmigración",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "Security and Immigration"
+                },
+                {
+                    "id": "day_8",
+                    "title": "Me preocupa perder mi conexión.",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "I'm worried I might miss my connection."
+                },
+                {
+                    "id": "day_9",
+                    "title": "Mi equipaje aún no ha llegado.",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "My luggage hasn't arrived yet."
+                },
+                {
+                    "id": "day_10",
+                    "title": "Preferiría un asiento de pasillo, por favor.",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "I'd prefer an aisle seat, please."
+                },
+                {
+                    "id": "day_11",
+                    "title": "Confianza en Viajes",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "Travel Confidence - Review Day"
+                }
+            ]
+        },
+        {
+            "id": "unit_2",
+            "title": "Hotel y Alojamiento",
+            "days":
+            [
+                {
+                    "id": "day_12",
+                    "title": "Check-in del Hotel y Servicios",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "Hotel Check-in & Services"
+                },
+                {
+                    "id": "day_13",
+                    "title": "¿A qué hora sirven el desayuno?",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "What time do you serve breakfast?"
+                },
+                {
+                    "id": "day_14",
+                    "title": "Me gustaría pedir servicio a la habitación.",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "I'd like to order room service."
+                },
+                {
+                    "id": "day_15",
+                    "title": "El aire acondicionado no funciona.",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "The air conditioning isn't working."
+                },
+                {
+                    "id": "day_16",
+                    "title": "¿Podemos guardar nuestras maletas aquí?",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1494790108755-2616c989e8a8?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "Can we store our bags here?"
+                },
+                {
+                    "id": "day_17",
+                    "title": "Dominio de Estancia Cómoda",
+                    "thumbnailImageUrl": "https://images.unsplash.com/photo-1494790108755-2616c989e8a8?w=150&h=150&fit=crop&crop=face",
+                    "subtitle": "Comfortable Stay Mastery - Review Day"
+                }
+            ]
+        }
+    ]
+}

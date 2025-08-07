@@ -1,0 +1,192 @@
+{
+  "responses": {
+    "day_0": {
+      "transcriptionResults": [
+        {
+          "id": "msg-1",
+          "type": "asrResult",
+          "text": "¿Puede",
+          "isFinal": false,
+          "delayMs": 600
+        },
+        {
+          "id": "msg-2", 
+          "type": "asrResult",
+          "text": "¿Puede recomendar",
+          "isFinal": false,
+          "delayMs": 500
+        },
+        {
+          "id": "msg-3",
+          "type": "asrResult", 
+          "text": "¿Puede recomendar un",
+          "isFinal": false,
+          "delayMs": 400
+        },
+        {
+          "id": "msg-4",
+          "type": "asrResult",
+          "text": "¿Puede recomendar un buen",
+          "isFinal": false,
+          "delayMs": 600
+        },
+        {
+          "id": "msg-5",
+          "type": "asrResult",
+          "text": "¿Puede recomendar un buen restaurante?",
+          "isFinal": true,
+          "delayMs": 700
+        }
+      ]
+    },
+    "day_1": {
+      "transcriptionResults": [
+        {
+          "id": "msg-1",
+          "type": "asrResult",
+          "text": "¿Podríamos",
+          "isFinal": false,
+          "delayMs": 550
+        },
+        {
+          "id": "msg-2",
+          "type": "asrResult",
+          "text": "¿Podríamos tener",
+          "isFinal": false,
+          "delayMs": 400
+        },
+        {
+          "id": "msg-3",
+          "type": "asrResult",
+          "text": "¿Podríamos tener una",
+          "isFinal": false,
+          "delayMs": 350
+        },
+        {
+          "id": "msg-4",
+          "type": "asrResult",
+          "text": "¿Podríamos tener una mesa",
+          "isFinal": false,
+          "delayMs": 500
+        },
+        {
+          "id": "msg-5",
+          "type": "asrResult",
+          "text": "¿Podríamos tener una mesa junto",
+          "isFinal": false,
+          "delayMs": 450
+        },
+        {
+          "id": "msg-6",
+          "type": "asrResult",
+          "text": "¿Podríamos tener una mesa junto a la ventana?",
+          "isFinal": true,
+          "delayMs": 600
+        }
+      ]
+    },
+    "day_2": {
+      "transcriptionResults": [
+        {
+          "id": "msg-1",
+          "type": "asrResult",
+          "text": "¿Podríamos",
+          "isFinal": false,
+          "delayMs": 500
+        },
+        {
+          "id": "msg-2",
+          "type": "asrResult",
+          "text": "¿Podríamos ver",
+          "isFinal": false,
+          "delayMs": 450
+        },
+        {
+          "id": "msg-3",
+          "type": "asrResult",
+          "text": "¿Podríamos ver el",
+          "isFinal": false,
+          "delayMs": 300
+        },
+        {
+          "id": "msg-4",
+          "type": "asrResult",
+          "text": "¿Podríamos ver el menú,",
+          "isFinal": false,
+          "delayMs": 600
+        },
+        {
+          "id": "msg-5",
+          "type": "asrResult",
+          "text": "¿Podríamos ver el menú, por favor?",
+          "isFinal": true,
+          "delayMs": 550
+        }
+      ]
+    },
+    "day_3": {
+      "transcriptionResults": [
+        {
+          "id": "msg-1",
+          "type": "asrResult",
+          "text": "Quiero",
+          "isFinal": false,
+          "delayMs": 400
+        },
+        {
+          "id": "msg-2",
+          "type": "asrResult",
+          "text": "Quiero la",
+          "isFinal": false,
+          "delayMs": 350
+        },
+        {
+          "id": "msg-3",
+          "type": "asrResult",
+          "text": "Quiero la pasta",
+          "isFinal": false,
+          "delayMs": 500
+        },
+        {
+          "id": "msg-4",
+          "type": "asrResult",
+          "text": "Quiero la pasta sin",
+          "isFinal": false,
+          "delayMs": 400
+        },
+        {
+          "id": "msg-5",
+          "type": "asrResult",
+          "text": "Quiero la pasta sin champiñones.",
+          "isFinal": true,
+          "delayMs": 600
+        }
+      ]
+    },
+    "default": {
+      "transcriptionResults": [
+        {
+          "id": "msg-1",
+          "type": "asrResult",
+          "text": "Hola,",
+          "isFinal": false,
+          "delayMs": 400
+        },
+        {
+          "id": "msg-2",
+          "type": "asrResult",
+          "text": "Hola, ¿cómo",
+          "isFinal": false,
+          "delayMs": 500
+        },
+        {
+          "id": "msg-3",
+          "type": "asrResult",
+          "text": "Hola, ¿cómo está?",
+          "isFinal": true,
+          "delayMs": 450
+        }
+      ]
+    }
+  }
+}
